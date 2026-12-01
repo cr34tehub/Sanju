@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanju</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-overlay"></div>
+  <div class="balloons" id="balloons"></div>
+  <div class="twinkles" id="twinkles"></div>
+  <div class="fx" id="fx"></div>
+
+  <button class="music-btn" id="musicBtn">গান বাজাও</button>
+
+  <main class="deck">
+
+    <!-- Page: waiting / countdown -->
+    <section class="page active" id="page-lock">
+      <div class="avatar">
+        <img src="img1.jpg" alt="Sanju" onerror="this.style.display='none'">
+      </div>
+      <h1 class="name">Sanju</h1>
+      <p class="status" id="status">Waiting for time</p>
+      <div class="timer" id="countdown"></div>
+    </section>
+
+    <!-- Page: main menu (3 buttons) -->
+    <section class="page" id="page-menu">
+      <h2 class="hb-title">Happy Birthday</h2>
+      <p class="hb-name">Sanju</p>
+      <div class="menu">
+        <button class="menu-btn" data-go="photo">ছবি ও শুভেচ্ছা</button>
+        <button class="menu-btn" data-go="cake">কেক</button>
+        <button class="menu-btn" data-go="letter">চিঠি</button>
+      </div>
+    </section>
+
+    <!-- Page 1: photo + candles + happy birthday -->
+    <section class="page" id="page-photo">
+      <div class="avatar small">
+        <img src="img1.jpg" alt="Sanju" onerror="this.style.display='none'">
+      </div>
+      <h2 class="hb-title small">Happy Birthday</h2>
+      <div class="candles small" data-count="3"></div>
+      <button class="candle-btn">মোমবাতি নিভাও</button>
+      <div class="card">
+        <p class="wish" id="wish"></p>
+      </div>
+      <button class="back-btn" data-go="menu">মেনুতে ফিরে যাও</button>
+    </section>
+
+    <!-- Page 2: cake + candles -->
+    <section class="page" id="page-cake">
+      <p class="label">মোমবাতি নিভিয়ে কেক কাটো</p>
+      <div class="cake-wrap">
+        <div class="candles" data-count="5"></div>
+        <div class="cake">
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+        </div>
+      </div>
+      <button class="candle-btn">মোমবাতি নিভাও</button>
+      <button class="back-btn" data-go="menu">মেনুতে ফিরে যাও</button>
+    </section>
+
+    <!-- Page 3: birthday letter -->
+    <section class="page" id="page-letter">
+      <div class="letter">
+        <div class="sticker s1">🎈</div>
+        <div class="sticker s2">🎁</div>
+        <div class="sticker s3">⭐</div>
+        <p class="letter-text" id="letterText"></p>
+      </div>
+      <button class="back-btn" data-go="menu">মেনুতে ফিরে যাও</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

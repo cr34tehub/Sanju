@@ -6,11 +6,11 @@ const CONFIG = {
 
   // Birthday time. Example: "2026-12-02T00:00:00"
   // এখন খালি রাখা আছে। পরে সময় বসাবে।
-  birthday: null,
+  birthday: "2026-12-02T00:00:00+06:00",
 
   // true = preview mode: কিছুক্ষণ পর নিজে থেকে খুলবে (দেখার জন্য)
   // সময় বসানোর পর false করবে।
-  previewMode: true,
+ previewMode: false, 
 
   wish:
 `Happy Birthday Sanju! 🎉
